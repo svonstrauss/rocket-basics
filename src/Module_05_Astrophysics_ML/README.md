@@ -13,15 +13,17 @@ Module 5 is where we connect space physics to data science:
 ## What can I do next?
 
 - If you’re new: start with Modules 1–4 first (physics + orbital mechanics + propulsion + human factors).
-- Start with the first notebook: `Learn/01_Space_Data_Basics.ipynb`.
+- Start with `Learn/01_Space_Data_Basics.ipynb`, then continue to:
+  - `Learn/02_Anomaly_Detection_Basics.ipynb`
+  - `Learn/03_Forecasting_Basics.ipynb`
 
 ## Planned structure
 
 ### Learn (notebooks)
 `Learn/` will contain short, teachable notebooks (high school → college):
 - `01_Space_Data_Basics.ipynb` (datasets, units, time series, plotting) ✅
-- `02_Anomaly_Detection_Basics.ipynb` (thresholds → z‑scores → simple models)
-- `03_Forecasting_Basics.ipynb` (baselines → features → uncertainty)
+- `02_Anomaly_Detection_Basics.ipynb` (rules → rolling stats → robust methods) ✅
+- `03_Forecasting_Basics.ipynb` (baselines → splits → error) ✅
 
 ### Projects (code)
 `Projects/` will contain interactive projects:

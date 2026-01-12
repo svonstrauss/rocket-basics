@@ -46,10 +46,13 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 ### Module 5 (Astrophysics & Machine Learning)
 
 - [Space Data Basics](src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb)
+- [Anomaly Detection Basics](src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb)
+- [Forecasting Basics](src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb)
 
 ### Module 6 (Capstone)
 
 - [Capstone Planning](src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb)
+- [Capstone Template](src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb)
 
 ## Run notebooks in your browser (no install)
 
@@ -63,7 +66,10 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 - [Human Factors Basics (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_04_Human_Factors/Learn/01_Human_Factors_Basics.ipynb)
 - [Space Policy Basics (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_04_Human_Factors/Learn/02_Space_Policy_Basics.ipynb)
 - [Space Data Basics (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb)
+- [Anomaly Detection Basics (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb)
+- [Forecasting Basics (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb)
 - [Capstone Planning (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb)
+- [Capstone Template (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?labpath=src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb)
 
 ### Colab (fastest “click and run”)
 
@@ -75,7 +81,10 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 - [Human Factors Basics (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_04_Human_Factors/Learn/01_Human_Factors_Basics.ipynb)
 - [Space Policy Basics (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_04_Human_Factors/Learn/02_Space_Policy_Basics.ipynb)
 - [Space Data Basics (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb)
+- [Anomaly Detection Basics (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb)
+- [Forecasting Basics (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb)
 - [Capstone Planning (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb)
+- [Capstone Template (Colab)](https://colab.research.google.com/github/svonstrauss/rocket-basics/blob/main/src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb)
 
 ## Interactive “apps” (hosted separately)
 

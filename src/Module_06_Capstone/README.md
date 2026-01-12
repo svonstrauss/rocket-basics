@@ -15,7 +15,9 @@ In the capstone, you’ll make and defend real engineering choices:
 ## What can I do next?
 
 - If you’re learning: finish Modules 1–4 first.
-- Start with the first planning notebook: `Learn/01_Capstone_Planning.ipynb`.
+- Start with:
+  - `Learn/01_Capstone_Planning.ipynb` (budgets + trades)
+  - `Learn/02_Capstone_Template.ipynb` (timeline + architecture + deliverables)
 
 ## Planned structure
 

@@ -13,7 +13,10 @@ project:
     - src/Module_04_Human_Factors/Learn/01_Human_Factors_Basics.ipynb
     - src/Module_04_Human_Factors/Learn/02_Space_Policy_Basics.ipynb
     - src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb
+    - src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb
+    - src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb
     - src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb
+    - src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb
 
 website:
   title: "Rocket Basics"
@@ -58,10 +61,16 @@ website:
         menu:
           - text: Space Data Basics
             href: src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb
+          - text: Anomaly Detection Basics
+            href: src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb
+          - text: Forecasting Basics
+            href: src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb
       - text: Module 6 (Capstone)
         menu:
           - text: Capstone Planning
             href: src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb
+          - text: Capstone Template
+            href: src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb
     right:
       - icon: github
         href: "https://github.com/svonstrauss/rocket-basics"
