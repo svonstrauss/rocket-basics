@@ -91,12 +91,18 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 Some projects need a Python backend (they cannot run directly on GitHub Pages):
 
 - **Propellant Explorer (Streamlit app)**: deploy via Streamlit Community Cloud using `src/Module_03_Propulsion/Projects/Propellant_Explorer/app.py`
+- **Telemetry Lab (Streamlit app)**: deploy via Streamlit Community Cloud using `src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/app.py`
 
 ## Run locally (best for full simulations)
 
 ```bash
 pip install -r src/Module_03_Propulsion/Projects/Propellant_Explorer/requirements.txt
 streamlit run src/Module_03_Propulsion/Projects/Propellant_Explorer/app.py
+```
+
+```bash
+pip install -r src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/requirements.txt
+streamlit run src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/app.py
 ```
 
 

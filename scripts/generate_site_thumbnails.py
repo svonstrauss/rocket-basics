@@ -229,6 +229,42 @@ def thumb_propellant_explorer(out_path: Path):
     _finish(fig, "Propellant Explorer (Web App)", "Compare fuels, balance reactions, and compute Δv with sliders", out_path)
 
 
+def thumb_telemetry_lab(out_path: Path):
+    rng = np.random.default_rng(12)
+    t_h = np.linspace(0, 48, 900)
+
+    # Toy telemetry signal (battery) + an injected sag window
+    battery = 28.0 + 0.03 * rng.normal(size=len(t_h))
+    sag = (t_h > 28.0) & (t_h < 28.8)
+    battery[sag] -= 0.9
+
+    # Toy "flags" (slightly wider than the true sag)
+    flags = (t_h > 27.6) & (t_h < 29.2)
+
+    fig, axes = plt.subplots(2, 1, figsize=(12, 6.75), gridspec_kw={"height_ratios": [2.2, 1.2]})
+
+    ax = axes[0]
+    ax.plot(t_h, battery, color="#7CFC00", lw=2.2, label="battery_v (toy)")
+    ax.fill_between(t_h, battery, np.nanmin(battery) - 0.2, color="#7CFC00", alpha=0.08)
+    ax.axvspan(28.0, 28.8, color="#FF4D6D", alpha=0.14, label="injected anomaly")
+    ax.scatter(t_h[flags][::20], battery[flags][::20], s=18, color="#FF4D6D", alpha=0.9, label="detector flags")
+    ax.set_xlabel("Time (hours)")
+    ax.set_ylabel("Battery (V)")
+    ax.set_title("Telemetry + anomalies (illustrative)")
+    ax.set_xlim(0, 48)
+    ax.legend(loc="upper right", frameon=True, facecolor="#0b0f14", edgecolor="#2A3340")
+
+    ax2 = axes[1]
+    models = ["Threshold", "Rolling z", "Robust z"]
+    f1 = [0.92, 0.36, 0.68]
+    ax2.bar(models, f1, color=["#00D4FF", "#FCA311", "#C77DFF"], alpha=0.9, edgecolor="#2A3340")
+    ax2.set_ylim(0, 1.0)
+    ax2.set_ylabel("F1 (toy)")
+    ax2.set_title("Scorecard (illustrative)")
+
+    _finish(fig, "Telemetry Lab (Dashboard)", "Telemetry viewer, anomaly detectors, and forecasting baselines", out_path)
+
+
 def main():
     _base_style()
 
@@ -242,6 +278,7 @@ def main():
         "crew_safety.png": thumb_crew_safety,
         "policy_calculator.png": thumb_policy_calculator,
         "propellant_explorer.png": thumb_propellant_explorer,
+        "telemetry_lab.png": thumb_telemetry_lab,
     }
 
     for filename, fn in thumbs.items():

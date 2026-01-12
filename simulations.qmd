@@ -221,4 +221,32 @@ python calculator.py
 :::
 :::
 
+---
+
+## Module 5 — Astrophysics & Machine Learning {#module-5}
+
+:::: {.columns}
+:::: {.column width="45%"}
+![Preview of the Telemetry Lab dashboard](assets/simulations/telemetry_lab.png)
+::::
+:::: {.column width="55%"}
+### Telemetry Lab (Dashboard)
+
+**What it is:** A hands-on dashboard for time series telemetry, missing data, anomaly detection, and forecasting baselines.  
+**Next step:** Open the app and tune the detector settings until you understand the precision/recall tradeoff.
+
+- **Docs**: [README](https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/README.md) · [Explanation](https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/EXPLANATION.md)
+- **Run locally**:
+
+```bash
+cd src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+- **Run in browser (Binder, one‑click)**: [Launch Telemetry Lab](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/)
+
+::::
+::::
+
 

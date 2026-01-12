@@ -65,6 +65,10 @@ website:
             href: src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb
           - text: Forecasting Basics
             href: src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb
+          - text: Module 5 Simulations
+            href: simulations.qmd#module-5
+          - text: Telemetry Lab (Docs)
+            href: "https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/README.md"
       - text: Module 6 (Capstone)
         menu:
           - text: Capstone Planning

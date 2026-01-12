@@ -26,7 +26,11 @@ Module 5 is where we connect space physics to data science:
 - `03_Forecasting_Basics.ipynb` (baselines → splits → error) ✅
 
 ### Projects (code)
-`Projects/` will contain interactive projects:
+`Projects/` contains interactive dashboards and projects:
+- **Telemetry Lab (Dashboard)** ✅  
+  A Streamlit app that lets you explore telemetry, missing data, anomaly detectors, and forecasting baselines.
+
+Planned next:
 - **Orbital Anomaly Detector** (telemetry features + anomaly flags)
 - **Solar Flare / Space Weather Predictor** (forecasting + evaluation)
 

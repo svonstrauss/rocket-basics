@@ -14,6 +14,17 @@ if command -v streamlit >/dev/null 2>&1; then
     --server.enableXsrfProtection false \
     --server.baseUrlPath proxy/8501 \
     >/tmp/streamlit.log 2>&1 &
+
+  # Start the Module 5 Telemetry Lab Streamlit app in the background so it can be used via:
+  # https://mybinder.org/... ?urlpath=proxy/8502/
+  streamlit run src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/app.py \
+    --server.address 0.0.0.0 \
+    --server.port 8502 \
+    --server.headless true \
+    --server.enableCORS false \
+    --server.enableXsrfProtection false \
+    --server.baseUrlPath proxy/8502 \
+    >/tmp/streamlit-telemetry.log 2>&1 &
 fi
 
 # Continue with the standard Binder entrypoint (JupyterLab)
