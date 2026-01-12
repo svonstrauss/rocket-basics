@@ -7,3 +7,4 @@ This folder contains notebooks that help you **plan the capstone**:
 
 **Notebooks:**
 - `01_Capstone_Planning.ipynb` ✅
+- `02_Capstone_Template.ipynb` ✅
