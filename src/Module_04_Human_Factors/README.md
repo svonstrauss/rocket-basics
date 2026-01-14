@@ -17,6 +17,9 @@ Start with the notebooks in `Learn/` (they’re written for high school + colleg
 1. **[Crew Safety Simulator](Projects/Crew_Safety_Simulator/README.md):** Models G-forces and vibrations on astronauts during launch and landing using damped oscillation physics.
 2. **[Space Policy Risk Calculator](Projects/Space_Policy_Calculator/README.md):** A framework to assess regulatory compliance and mission risk for space operations.
 
+**Note:** These projects open interactive Matplotlib windows, so they run best **locally**.  
+If you want browser-based dashboards, start from the repo’s **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)**.
+
 ## Core Concepts
 
 ### Human Factors in Spaceflight

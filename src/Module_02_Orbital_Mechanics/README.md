@@ -13,6 +13,9 @@ Start with the interactive notebooks in the `Learn/` folder:
 
 ## 🚀 Projects
 
+**Want a single launcher?** The repo includes a browser-friendly **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)** that links all dashboards + simulations.  
+(These Module 2 simulators still run best **locally** because they open interactive windows/plots.)
+
 ### 1. [Starlink Orbit Propagator](Projects/Starlink_Propagator/README.md)
 Propagate satellite orbits with real physics:
 - J2 perturbation effects

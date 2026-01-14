@@ -29,6 +29,14 @@ website:
         href: index.qmd
       - text: Simulations
         href: simulations.qmd
+      - text: Run in Browser
+        menu:
+          - text: Dashboard Hub (Binder)
+            href: "https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/"
+          - text: Propellant Explorer (Binder)
+            href: "https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8501/"
+          - text: Telemetry Lab (Binder)
+            href: "https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/"
       - text: Module 1 (Foundations)
         menu:
           - text: Intro to Rocket Science

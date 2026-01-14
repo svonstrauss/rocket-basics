@@ -1,34 +1,47 @@
 # Module 5: Astrophysics & Machine Learning
 
-**Status:** In progress  
-**Goal:** Learn how to use **real space data** to build intuition and simple ML models (forecasting + anomaly detection).
+**Duration:** 6 Weeks  
+**Goal:** Learn how to use **space-style data** to build intuition and simple models (anomaly detection + forecasting).
 
 ## What is this?
 
-Module 5 is where we connect space physics to data science:
-- Space weather (solar activity, geomagnetic indices)
-- Remote sensing / Earth observation time series
-- Anomaly detection for spacecraft telemetry‑style signals
+Module 5 is where we connect space systems to data work:
+- **Telemetry** (numbers over time)
+- **Missing data** (downlink gaps)
+- **Anomaly detection** (rules → rolling stats → robust methods)
+- **Forecasting** (baselines, splits, error metrics)
 
 ## What can I do next?
 
-- If you’re new: start with Modules 1–4 first (physics + orbital mechanics + propulsion + human factors).
-- Start with `Learn/01_Space_Data_Basics.ipynb`, then continue to:
-  - `Learn/02_Anomaly_Detection_Basics.ipynb`
-  - `Learn/03_Forecasting_Basics.ipynb`
+- If you’re new: do Modules 1–4 first (physics + orbits + propulsion + human factors).
+- Start with the notebooks in `Learn/`, then try the dashboard in `Projects/`.
 
-## Planned structure
+## 🎓 Learning Path (notebooks)
 
-### Learn (notebooks)
-`Learn/` will contain short, teachable notebooks (high school → college):
-- `01_Space_Data_Basics.ipynb` (datasets, units, time series, plotting) ✅
-- `02_Anomaly_Detection_Basics.ipynb` (rules → rolling stats → robust methods) ✅
-- `03_Forecasting_Basics.ipynb` (baselines → splits → error) ✅
+| Notebook | Topics Covered | Time |
+|---|---|---|
+| `Learn/01_Space_Data_Basics.ipynb` ✅ | time series basics, units, missing data, plotting | 1–2 hours |
+| `Learn/02_Anomaly_Detection_Basics.ipynb` ✅ | threshold rules, rolling z, robust MAD, scoring | 1–2 hours |
+| `Learn/03_Forecasting_Basics.ipynb` ✅ | train/test splits, baselines, MAE/RMSE, residuals | 1–2 hours |
 
-### Projects (code)
-`Projects/` contains interactive dashboards and projects:
-- **Telemetry Lab (Dashboard)** ✅  
-  A Streamlit app that lets you explore telemetry, missing data, anomaly detectors, and forecasting baselines.
+## 🚀 Projects (dashboards)
+
+### 1) Telemetry Lab (Dashboard) ✅
+
+An interactive Streamlit dashboard with two labs:
+- **Anomaly Detection** (live flags + precision/recall/F1)
+- **Forecasting** (baselines + error metrics)
+
+**Run locally:**
+
+```bash
+cd Projects/Telemetry_Lab
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**Run in browser (Binder, one-click):**  
+[Launch Telemetry Lab](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/)
 
 Planned next:
 - **Orbital Anomaly Detector** (telemetry features + anomaly flags)

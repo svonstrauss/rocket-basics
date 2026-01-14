@@ -28,6 +28,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+**Run in browser (Binder, one-click):**  
+[Launch Propellant Explorer](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8501/)
+
+Tip: for a single “front door” that links all dashboards + simulations, use the **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)**.
+
 ### 2. [Starship Trade Simulator](Projects/Starship_Trade_Simulator/README.md)
 Analyze payload vs. delta-V trade-offs:
 - Multi-stage rocket analysis

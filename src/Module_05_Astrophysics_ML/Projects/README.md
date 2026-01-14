@@ -1,6 +1,8 @@
 # Module 5 — Projects
 
-This folder will contain interactive projects for Module 5.
+This folder contains interactive projects for Module 5.
+
+Tip: for a single “front door” that links all dashboards + simulations, use the **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)**.
 
 ## Available dashboards
 

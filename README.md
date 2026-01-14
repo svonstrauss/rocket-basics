@@ -4,6 +4,8 @@ A hands-on educational repository for learning aerospace engineering, orbital me
 
 **Project site (notebooks + docs):** [svonstrauss.github.io/rocket-basics](https://svonstrauss.github.io/rocket-basics/)
 
+**Run dashboards in your browser (Binder):** [Dashboard Hub](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)
+
 **Perfect for:** Students, developers curious about aerospace, or anyone who's ever wondered "how does a rocket actually get to orbit?"
 
 ---
@@ -29,8 +31,8 @@ A hands-on educational repository for learning aerospace engineering, orbital me
 | **[Module 2](src/Module_02_Orbital_Mechanics/README.md)** | Orbital Mechanics | J2 Perturbations, Hohmann Transfers, Lambert's Problem |
 | **[Module 3](src/Module_03_Propulsion/README.md)** | Propulsion & Systems | Tsiolkovsky Equation, Mass Ratios, Staging |
 | **[Module 4](src/Module_04_Human_Factors/README.md)** | Human Factors | G-Force Limits, Vibration Analysis, Space Policy |
-| **Module 5** | Astrophysics & ML | *Coming Soon* |
-| **Module 6** | Capstone Mission | *Coming Soon* |
+| **[Module 5](src/Module_05_Astrophysics_ML/README.md)** | Astrophysics & ML | Telemetry, Anomaly Detection, Forecasting |
+| **[Module 6](src/Module_06_Capstone/README.md)** | Capstone Mission | Mission planning, trade studies, portfolio deliverables |
 
 ---
 
@@ -144,9 +146,37 @@ python simulator.py
 
 ---
 
+### 7. Propellant Explorer (Dashboard)
+**Learn:** How rocket propellants change mission capability (Isp + density + Δv)
+
+```bash
+cd src/Module_03_Propulsion/Projects/Propellant_Explorer
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**Run in browser (Binder):** [Launch Propellant Explorer](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8501/)
+
+---
+
+### 8. Telemetry Lab (Dashboard)
+**Learn:** How real spacecraft-style data analysis works (time series, missing data, anomaly detection, forecasting)
+
+```bash
+cd src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**Run in browser (Binder):** [Launch Telemetry Lab](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/)
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Python 3.10+** with NumPy, Matplotlib, SciPy
+- **Streamlit + Plotly** for interactive dashboards
+- **Quarto** for the GitHub Pages website
 - **C++/OpenGL** for advanced 3D visualization (optional)
 
 ---
@@ -160,6 +190,9 @@ rocket-basics/
 │   ├── Module_02_Orbital_Mechanics/ # Kepler, perturbations, transfers
 │   ├── Module_03_Propulsion/       # Rocket equation, staging
 │   ├── Module_04_Human_Factors/    # Safety, policy
+│   ├── Module_05_Astrophysics_ML/  # Telemetry + anomaly detection + forecasting
+│   ├── Module_06_Capstone/         # Capstone planning notebooks
+│   ├── Dashboard_Hub/              # Streamlit hub linking dashboards + simulations
 │   └── shared/                     # OpenGL Earth viewer (advanced)
 └── README.md
 ```

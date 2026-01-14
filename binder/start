@@ -6,6 +6,17 @@ set -e
 #
 # Note: the baseUrlPath MUST match the proxy path for assets/websockets to work.
 if command -v streamlit >/dev/null 2>&1; then
+  # Start the Rocket Basics Dashboard Hub in the background so it can be used via:
+  # https://mybinder.org/... ?urlpath=proxy/8500/
+  streamlit run src/Dashboard_Hub/app.py \
+    --server.address 0.0.0.0 \
+    --server.port 8500 \
+    --server.headless true \
+    --server.enableCORS false \
+    --server.enableXsrfProtection false \
+    --server.baseUrlPath proxy/8500 \
+    >/tmp/streamlit-hub.log 2>&1 &
+
   streamlit run src/Module_03_Propulsion/Projects/Propellant_Explorer/app.py \
     --server.address 0.0.0.0 \
     --server.port 8501 \

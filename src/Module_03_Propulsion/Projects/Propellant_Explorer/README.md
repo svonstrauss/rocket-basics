@@ -26,6 +26,11 @@ streamlit run app.py
 
 Then open http://localhost:8501 in your browser!
 
+**Run in browser (Binder, one-click):**  
+[Launch Propellant Explorer](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8501/)
+
+Tip: for a single “front door” that links all dashboards + simulations, use the **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)**.
+
 ### Option 2: Command Line Testing
 
 ```bash

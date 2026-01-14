@@ -21,6 +21,7 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 [Start Module 1: Intro to Rocket Science →](src/Module_01_Foundations/Learn/01_Introduction_to_Rocket_Science.ipynb){.btn .btn-primary}
 [Browse all notebooks](#notebooks){.btn .btn-outline-secondary}
 [See the simulations →](simulations.qmd){.btn .btn-outline-secondary}
+[Launch dashboards (Binder) →](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/){.btn .btn-outline-secondary}
 
 ## Notebooks {#notebooks}
 
@@ -90,6 +91,7 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 
 Some projects need a Python backend (they cannot run directly on GitHub Pages):
 
+- **Dashboard Hub (Binder)**: launch the Streamlit hub that links to all dashboards: [Open Dashboard Hub](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)
 - **Propellant Explorer (Streamlit app)**: deploy via Streamlit Community Cloud using `src/Module_03_Propulsion/Projects/Propellant_Explorer/app.py`
 - **Telemetry Lab (Streamlit app)**: deploy via Streamlit Community Cloud using `src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/app.py`
 

@@ -16,6 +16,9 @@ Start with the interactive notebooks in the `Learn/` folder:
 
 After completing the learning notebooks, explore the interactive simulators:
 
+**Want a single launcher?** The repo includes a browser-friendly **[Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)** that links all dashboards + simulations.  
+(These Module 1 simulators still run best **locally** because they open interactive windows.)
+
 ### 1. [Rocket Ascent Simulator](Projects/Rocket_Ascent_Simulator/README.md)
 A 3D rocket launch simulation with:
 - Realistic physics (thrust, drag, gravity)

@@ -26,6 +26,10 @@ If you’re using the repository Binder environment, this dashboard can be acces
 
 - `https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/`
 
+Tip: you can also start from the repo’s **Dashboard Hub** (Binder) and open Telemetry Lab from there:
+
+- `https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/`
+
 ## Files
 
 - `app.py`: the Streamlit UI (tabs + plots + explanations)

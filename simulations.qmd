@@ -10,7 +10,9 @@ GitHub Pages is a **static** website. It can show the code, text, and plots — 
 ## What can I do next?
 
 - **If you want the full experience** (interactive Matplotlib windows, keyboard controls, smooth animation): run locally.
-- **If you want “click and run in browser”**: use Binder/Colab (best for notebooks) and Binder/Streamlit (best for `Propellant_Explorer`).
+- **If you want “click and run in browser”**:
+  - **Notebooks**: Binder / Colab
+  - **Dashboards**: [Open the Dashboard Hub (Binder)](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/)
 
 ---
 
