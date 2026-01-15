@@ -27,4 +27,18 @@ img {
   border: 1px solid rgba(42, 51, 64, 0.9);
 }
 
+/* Prevent long inline code (e.g., file paths) from causing horizontal page scroll on mobile */
+code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Preserve code-block formatting */
+pre code {
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
 
