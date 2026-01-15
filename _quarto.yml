@@ -37,51 +37,31 @@ website:
             href: "https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8501/"
           - text: Telemetry Lab (Binder)
             href: "https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8502/"
-      - text: Module 1 (Foundations)
+      - text: Notebooks
         menu:
-          - text: Intro to Rocket Science
+          - text: "1 — Intro to Rocket Science"
             href: src/Module_01_Foundations/Learn/01_Introduction_to_Rocket_Science.ipynb
-          - text: Orbital Mechanics Basics
+          - text: "1 — Orbital Mechanics Basics"
             href: src/Module_01_Foundations/Learn/02_Orbital_Mechanics_Basics.ipynb
-      - text: Module 2 (Orbital Mechanics)
-        menu:
-          - text: Interplanetary Travel
+          - text: "2 — Interplanetary Travel"
             href: src/Module_02_Orbital_Mechanics/Learn/01_Interplanetary_Travel.ipynb
-      - text: Module 3 (Propulsion)
-        menu:
-          - text: Rocket Engines
+          - text: "3 — Rocket Engines"
             href: src/Module_03_Propulsion/Learn/01_Rocket_Engines.ipynb
-          - text: Propellants Deep Dive
+          - text: "3 — Propellants Deep Dive"
             href: src/Module_03_Propulsion/Learn/02_Propellants_Deep_Dive.ipynb
-      - text: Module 4 (Human Factors)
-        menu:
-          - text: Human Factors Basics
+          - text: "4 — Human Factors Basics"
             href: src/Module_04_Human_Factors/Learn/01_Human_Factors_Basics.ipynb
-          - text: Space Policy Basics
+          - text: "4 — Space Policy Basics"
             href: src/Module_04_Human_Factors/Learn/02_Space_Policy_Basics.ipynb
-          - text: Module 4 Simulations
-            href: simulations.qmd#module-4
-          - text: Crew Safety Simulator (Docs)
-            href: "https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_04_Human_Factors/Projects/Crew_Safety_Simulator/README.md"
-          - text: Space Policy Risk Calculator (Docs)
-            href: "https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_04_Human_Factors/Projects/Space_Policy_Calculator/README.md"
-      - text: Module 5 (Astrophysics & ML)
-        menu:
-          - text: Space Data Basics
+          - text: "5 — Space Data Basics"
             href: src/Module_05_Astrophysics_ML/Learn/01_Space_Data_Basics.ipynb
-          - text: Anomaly Detection Basics
+          - text: "5 — Anomaly Detection Basics"
             href: src/Module_05_Astrophysics_ML/Learn/02_Anomaly_Detection_Basics.ipynb
-          - text: Forecasting Basics
+          - text: "5 — Forecasting Basics"
             href: src/Module_05_Astrophysics_ML/Learn/03_Forecasting_Basics.ipynb
-          - text: Module 5 Simulations
-            href: simulations.qmd#module-5
-          - text: Telemetry Lab (Docs)
-            href: "https://github.com/svonstrauss/rocket-basics/blob/main/src/Module_05_Astrophysics_ML/Projects/Telemetry_Lab/README.md"
-      - text: Module 6 (Capstone)
-        menu:
-          - text: Capstone Planning
+          - text: "6 — Capstone Planning"
             href: src/Module_06_Capstone/Learn/01_Capstone_Planning.ipynb
-          - text: Capstone Template
+          - text: "6 — Capstone Template"
             href: src/Module_06_Capstone/Learn/02_Capstone_Template.ipynb
     right:
       - icon: github

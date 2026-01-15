@@ -18,10 +18,12 @@ Rocket Basics is a hands-on collection of Python simulations and notebooks that 
 
 ## What can I do next?
 
+::: {.rb-cta-row}
 [Start Module 1: Intro to Rocket Science →](src/Module_01_Foundations/Learn/01_Introduction_to_Rocket_Science.ipynb){.btn .btn-primary}
-[Browse all notebooks](#notebooks){.btn .btn-outline-secondary}
 [See the simulations →](simulations.qmd){.btn .btn-outline-secondary}
 [Launch dashboards (Binder) →](https://mybinder.org/v2/gh/svonstrauss/rocket-basics/HEAD?urlpath=proxy/8500/){.btn .btn-outline-secondary}
+[Browse all notebooks](#notebooks){.btn .btn-outline-secondary}
+:::
 
 ## Notebooks {#notebooks}
 

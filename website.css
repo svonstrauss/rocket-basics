@@ -21,10 +21,47 @@ html {
   padding: 0.6rem 0.95rem;
 }
 
+/* CTA button row (home page) */
+.rb-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0 0;
+}
+
+.rb-cta-row .btn {
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .rb-cta-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 /* Thumbnails / screenshots */
 img {
   border-radius: 12px;
   border: 1px solid rgba(42, 51, 64, 0.9);
+}
+
+/* Improve secondary button contrast in dark mode (avoid "disabled" look) */
+body.quarto-dark .btn-outline-secondary {
+  color: rgba(255, 255, 255, 0.88);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+body.quarto-dark .btn-outline-secondary:hover,
+body.quarto-dark .btn-outline-secondary:focus-visible {
+  color: rgba(255, 255, 255, 0.96);
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.38);
+}
+
+/* Round callouts to match thumbnails */
+.callout {
+  border-radius: 12px;
 }
 
 /* Prevent long inline code (e.g., file paths) from causing horizontal page scroll on mobile */
